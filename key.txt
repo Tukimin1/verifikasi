@@ -15,14 +15,8 @@ f52562f9b8d6aeab
 #rawrll
 88b8e9da4c016127
 ee3e9880957452c7
-#Graa
-9695122e65173034
 #Revan
 fc590acbd1ddbe62
 e8c742fa1f8775ab
-#Amirz
-601658891af85706
-#.
-aff080e51cf1aaaa
 #fawwaz
 d98f66e244c657de
