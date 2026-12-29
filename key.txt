@@ -3,8 +3,6 @@
 da58734b484e3050
 #Rzzkz.
 1d32e3b934aac99d
-#AGATHA
-20c4f58fa0ff3f87@
 #Langit
 2c6241c44c29f4b8
 #MD saimun
@@ -18,5 +16,3 @@ ee3e9880957452c7
 #Revan
 #fc590acbd1ddbe62
 #e8c742fa1f8775ab
-#fawwaz
-d98f66e244c657de
