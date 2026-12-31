@@ -1,0 +1,22 @@
+{
+  "ID": "CP4A.261105.040.A1",
+  "BRAND": "google",
+  "DEVICE": "bluejay",
+  "MANUFACTURER": "Google",
+  "FINGERPRINT": "google/bluejay/bluejay:17/CP4A.261105.040.A1/16581829:user/release-keys",
+  "MODEL": "Pixel 6a",
+  "PRODUCT": "bluejay",
+  "SECURITY_PATCH": "2026-11-05",
+  "DEVICE_INITIAL_SDK_INT": "32",
+  "TYPE": "user",
+  "TAG": "release-keys",
+  "RELEASE": "17",
+  "DEBUG": false,
+  "spoofBuild": "1",
+  "spoofProps": "1",
+  "spoofProvider": "0",
+  "spoofSignature": "0",
+  "spoofVendingSdk": "0",
+  "spoofVendingBuild": "1",
+  "verboseLogs": "0"
+}
